@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Padel Country Club | البحيرة 1</title>
+<meta name="description" content="ملاعب بادل وبيكل بول في البحيرة 1. احجز عبر واتساب.">
+<link rel="icon" href="images/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--n:#030d26;--n2:#0a1a42;--b:#0356d1;--l:#aef23c;--t:#eef3ff;--m:#aebbe0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--n);color:var(--t);font:400 16px/1.8 Alexandria,Tahoma,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+header{position:fixed;inset:0 0 auto;z-index:9;background:#030d26ee;border-bottom:1px solid var(--b);display:flex;align-items:center;gap:20px;padding:8px 4vw}
+header>img{width:58px}
+nav{display:flex;gap:24px;margin:auto;font-size:14px}
+nav a:hover{color:var(--l)}
+.btn{display:inline-block;background:var(--l);color:var(--n);font-weight:600;padding:11px 28px;border-radius:40px;border:2px solid var(--l)}
+.btn.o{background:none;color:var(--t);border-color:var(--b)}
+.btn[disabled]{background:none;color:var(--m);border-color:#41507a;font-family:inherit;font-size:inherit;cursor:not-allowed}
+#menu{display:none;margin-inline-start:auto;background:none;border:0;color:var(--t);font-size:28px}
+.hero{min-height:100svh;display:flex;align-items:center;padding:110px 6vw 60px;background:linear-gradient(270deg,#030d26f5 25%,#030d2655),url(images/night.jpg) center/cover}
+h1{font-size:clamp(36px,6vw,78px);line-height:1.35;font-weight:800}
+h1 span{display:block;color:var(--l)}
+.hero p{max-width:34ch;margin:14px 0 28px;font-size:18px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));background:var(--n2);border-bottom:3px solid var(--b);text-align:center}
+.facts div{padding:22px;color:var(--m)}
+.facts b{display:block;color:var(--t);font-size:18px}
+section{padding:80px 6vw;max-width:1240px;margin:auto}
+h2{font-size:clamp(26px,4vw,42px);line-height:1.4;margin-bottom:14px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin-bottom:56px}
+.split:last-child{margin:0}
+.split img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:24px}
+.split p{color:var(--m)}
+.slide{opacity:0;translate:60px 0;transition:opacity .7s,translate .7s}
+.slide:nth-child(even){translate:-60px 0}
+.slide.on{opacity:1;translate:0}
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px}
+.gal img{height:420px;max-width:85%;object-fit:cover;flex:none;border-radius:18px;scroll-snap-align:center}
+iframe{width:100%;height:380px;border:0;border-radius:20px;margin:18px 0}
+footer{background:var(--n2);text-align:center;padding:40px 6vw 100px;color:var(--m)}
+footer a{color:var(--l)}
+.wa{position:fixed;bottom:18px;left:18px;z-index:9;box-shadow:0 6px 20px #0008}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:900px){
+header .btn{display:none}
+#menu{display:block}
+nav{display:none;position:absolute;top:100%;inset-inline:0;flex-direction:column;background:var(--n);padding:18px 6vw;gap:12px}
+nav.open{display:flex}
+.split{grid-template-columns:1fr;gap:18px}
+.gal img{height:320px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.slide{opacity:1;translate:0!important;transition:none}}
+</style>
+</head>
+<body>
+<header>
+<img src="images/logo.png" alt="Padel Country Club">
+<nav>
+<a href="#home">الرئيسية</a><a href="#about">عن النادي</a><a href="#courts">الملاعب</a><a href="#gallery">الصور</a><a href="#events">الفعاليات</a><a href="#map">الموقع</a><a href="#contact">تواصل معنا</a>
+</nav>
+<a class="btn" data-wa="book">احجز ملعبك الآن</a>
+<button id="menu" aria-label="القائمة" aria-expanded="false">☰</button>
+</header>
+
+<div class="hero" id="home">
+<div>
+<h1>نادي البادل<span>أكثر من مجرد لعبة!</span></h1>
+<p>استمتع بتجربة رياضية في أجواء مميزة، مع أصدقائك وعائلتك.</p>
+<div class="row">
+<a class="btn" data-wa="book">احجز الآن</a>
+<button class="btn o" disabled>تحميل التطبيق (قريباً)</button>
+</div>
+</div>
+</div>
+
+<div class="facts">
+<div><b>6 صباحاً - 1 ليلاً</b>ساعات العمل</div>
+<div><b>4 بادل و2 بيكل بول</b>ملاعب في الهواء الطلق</div>
+<div><b>البحيرة 1</b>شارع بحيرة ليمان</div>
+<div><b dir="ltr">+216 20 808 366</b>للحجز والاستفسار</div>
+</div>
+
+<section id="about">
+<div class="split slide">
+<div><h2>عن النادي</h2><p>Padel Country Club فضاء في البحيرة 1 يجمع محبي المضرب من مختلف المستويات. تعال للعب مع أصدقائك، أو لتطوير مهاراتك والتنافس.</p></div>
+<img src="images/terrace.jpg" alt="فضاء الجلوس في النادي" loading="lazy">
+</div>
+</section>
+
+<section id="courts">
+<div class="split slide">
+<img src="images/entrance.jpg" alt="مدخل ملعب البادل" loading="lazy">
+<div><h2>ملاعب البادل</h2><p>أربعة ملاعب خارجية بأرضية زرقاء وإنارة ليلية، لتلعب من الصباح الباكر إلى ما بعد منتصف الليل.</p></div>
+</div>
+<div class="split slide">
+<div><h2>البيكل بول</h2><p>ملعبان خارجيان وجلسات تعريفية لمن يريد تجربة اللعبة لأول مرة.</p></div>
+<img src="images/pickleball.jpg" alt="مضرب وكرة بيكل بول" loading="lazy">
+</div>
+</section>
+
+<section id="gallery">
+<h2>من أجواء النادي</h2>
+<div class="gal" tabindex="0">
+<img src="images/court.jpg" alt="ملعب ليلاً" loading="lazy">
+<img src="images/night.jpg" alt="الممر بجانب الملاعب" loading="lazy">
+<img src="images/terrace.jpg" alt="الجلسة الخارجية" loading="lazy">
+<img src="images/entrance.jpg" alt="مدخل الملعب" loading="lazy">
+<img src="images/pickleball.jpg" alt="معدات البيكل بول" loading="lazy">
+</div>
+</section>
+
+<section id="events">
+<h2>الفعاليات</h2>
+<p>بطولات بادل، وحصص تدريبية، وجلسات تعريفية بالبيكل بول. للمواعيد الجديدة تابعنا على <a href="https://www.instagram.com/padelcountry_club" target="_blank" rel="noopener" style="color:var(--l)">إنستغرام</a>.</p>
+</section>
+
+<section id="map">
+<h2>كيف تصل إلينا</h2>
+<p>Lac Palace، شارع بحيرة ليمان، البحيرة 1.</p>
+<iframe title="خريطة النادي" loading="lazy" src="https://maps.google.com/maps?q=Padel+Country+Club+Lac+1+Tunis&hl=ar&z=16&output=embed"></iframe>
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Padel+Country+Club+Lac+1+Tunis">قُدني إلى النادي</a>
+</section>
+
+<section id="contact">
+<h2>تواصل معنا</h2>
+<p style="margin-bottom:20px">سؤال أو حجز؟ راسلنا على واتساب.</p>
+<div class="row"><a class="btn" data-wa="ask">مراسلة خدمة العملاء</a><a class="btn o" href="tel:+21620808366">اتصال هاتفي</a></div>
+</section>
+
+<footer>
+<p>Padel Country Club</p>
+<p>برمجة وتصميم: ريان السعيداني، <a href="https://github.com/ryan-alsaidani" target="_blank" rel="noopener">GitHub</a></p>
+</footer>
+<a class="btn wa" data-wa="ask">خدمة العملاء</a>
+
+<script>
+const msg={book:'مرحباً، أريد حجز ملعب',ask:'مرحباً، لدي استفسار'};
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href='https://wa.me/21620808366?text='+encodeURIComponent(msg[a.dataset.wa]);a.target='_blank';a.rel='noopener'});
+const nav=document.querySelector('nav'),menu=document.getElementById('menu');
+menu.onclick=()=>menu.setAttribute('aria-expanded',nav.classList.toggle('open'));
+nav.onclick=()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded',false)};
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')),{threshold:.15});
+document.querySelectorAll('.slide').forEach(e=>io.observe(e));
+</script>
+</body>
+</html>
